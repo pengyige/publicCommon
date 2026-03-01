@@ -1,0 +1,4010 @@
+{
+  "map": [
+    {
+      "id": 1,
+      "type": 1,
+      "name": "原始部落",
+      "icon": "common/guanka1",
+      "bg": "common/map_level_1",
+      "mapInfo": "被遗忘的部族在此沉睡",
+      "width": 1536,
+      "height": 3072
+    },
+    {
+      "id": 2,
+      "type": 1,
+      "name": "无尽猎场",
+      "icon": "common/guanka2",
+      "bg": "common/map_level_2",
+      "mapInfo": "活下去，就是唯一的目标",
+      "width": 1536,
+      "height": 3072
+    },
+    {
+      "id": 3,
+      "type": 1,
+      "name": "幽影密林",
+      "icon": "common/guanka3",
+      "bg": "common/map_level_3",
+      "mapInfo": "密林从不欢迎闯入者",
+      "width": 1536,
+      "height": 3072
+    },
+    {
+      "id": 4,
+      "type": 1,
+      "name": "屠戮之地",
+      "icon": "common/guanka4",
+      "bg": "common/map_level_4",
+      "mapInfo": "唯有杀出重围，方能活着离开",
+      "width": 1536,
+      "height": 3072
+    }
+  ],
+  "monster": [
+    {
+      "id": 1,
+      "name": "怪物1",
+      "prefab": "monster1",
+      "atk": 15,
+      "hp": 80,
+      "speed": 100,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 2,
+      "name": "怪物2",
+      "prefab": "monster2",
+      "atk": 18,
+      "hp": 150,
+      "speed": 130,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 3,
+      "name": "怪物3",
+      "prefab": "monster3",
+      "atk": 20,
+      "hp": 180,
+      "speed": 150,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 4,
+      "name": "单发子弹怪物4",
+      "prefab": "monster4",
+      "atk": 25,
+      "hp": 220,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 5,
+      "name": "散花子弹怪物5(精英怪)",
+      "prefab": "monster5",
+      "atk": 15,
+      "hp": 8000,
+      "speed": 150,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 22,
+      "expMax": 22,
+      "coinMin": 100,
+      "coinMax": 100,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 6,
+      "name": "怪物6",
+      "prefab": "monster6",
+      "atk": 15,
+      "hp": 300,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 7,
+      "name": "怪物7",
+      "prefab": "monster7",
+      "atk": 15,
+      "hp": 350,
+      "speed": 250,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 8,
+      "name": "怪物8",
+      "prefab": "monster8",
+      "atk": 15,
+      "hp": 380,
+      "speed": 250,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 9,
+      "name": "月牙冲天怪物8(精英怪)",
+      "prefab": "monster9",
+      "atk": 15,
+      "hp": 9000,
+      "speed": 250,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 25,
+      "expMax": 25,
+      "coinMin": 120,
+      "coinMax": 120,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 10,
+      "name": "monster10(精英怪-连续冲击波)",
+      "prefab": "monster10",
+      "atk": 15,
+      "hp": 50000,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 11,
+      "name": "boss11",
+      "prefab": "monster11",
+      "atk": 15,
+      "hp": 50000,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 12,
+      "name": "怪物12",
+      "prefab": "monster12",
+      "atk": 20,
+      "hp": 300,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 13,
+      "name": "怪物13",
+      "prefab": "monster13",
+      "atk": 15,
+      "hp": 3000,
+      "speed": 350,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 14,
+      "name": "怪物14(精英怪-旋转斧头)",
+      "prefab": "monster14",
+      "atk": 25,
+      "hp": 50000,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 25,
+      "expMax": 25,
+      "coinMin": 120,
+      "coinMax": 120,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 15,
+      "name": "怪物15(普通斧头)",
+      "prefab": "monster15",
+      "atk": 25,
+      "hp": 5000,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 16,
+      "name": "怪物16(原地旋转斧头)",
+      "prefab": "monster16",
+      "atk": 15,
+      "hp": 5000,
+      "speed": 220,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 17,
+      "name": "怪物17(二图Boss)",
+      "prefab": "monster17",
+      "atk": 25,
+      "hp": 80000,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 200,
+      "coinMax": 200,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 18,
+      "name": "怪物18",
+      "prefab": "monster18",
+      "atk": 15,
+      "hp": 250,
+      "speed": 250,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 19,
+      "name": "怪物19",
+      "prefab": "monster19",
+      "atk": 25,
+      "hp": 500,
+      "speed": 250,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 20,
+      "name": "怪物20",
+      "prefab": "monster20",
+      "atk": 15,
+      "hp": 500,
+      "speed": 280,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 21,
+      "name": "怪物21",
+      "prefab": "monster21",
+      "atk": 20,
+      "hp": 250,
+      "speed": 200,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 22,
+      "name": "怪物22",
+      "prefab": "monster22",
+      "atk": 15,
+      "hp": 600,
+      "speed": 250,
+      "touchTime": 1,
+      "type": 1,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 23,
+      "name": "怪物23",
+      "prefab": "monster23",
+      "atk": 15,
+      "hp": 50000,
+      "speed": 250,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 25,
+      "expMax": 25,
+      "coinMin": 120,
+      "coinMax": 120,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 24,
+      "name": "怪物24",
+      "prefab": "monster24",
+      "atk": 15,
+      "hp": 60000,
+      "speed": 300,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 25,
+      "name": "怪物25",
+      "prefab": "monster25",
+      "atk": 15,
+      "hp": 600,
+      "speed": 320,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 1000,
+      "name": "怪物1000",
+      "prefab": "monster1000",
+      "atk": 25,
+      "hp": 50000,
+      "speed": 220,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 25,
+      "expMax": 25,
+      "coinMin": 120,
+      "coinMax": 120,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 3000,
+      "name": "怪物3000(慢速小球)",
+      "prefab": "monster3000",
+      "atk": 15,
+      "hp": 5000,
+      "speed": 220,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 4000,
+      "name": "怪物4000(冲击波)",
+      "prefab": "monster4000",
+      "atk": 15,
+      "hp": 4000,
+      "speed": 300,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    },
+    {
+      "id": 30,
+      "name": "怪物30",
+      "prefab": "monster30",
+      "atk": 15,
+      "hp": 800,
+      "speed": 320,
+      "touchTime": 1,
+      "type": 2,
+      "isData": 1,
+      "expProb": 0.5,
+      "expMin": 1,
+      "expMax": 1,
+      "coinMin": 1,
+      "coinMax": 1,
+      "propProbArr": null,
+      "propIdArr": null,
+      "propNumArr": null
+    }
+  ],
+  "levelinfo1": [
+    {
+      "id": 1,
+      "monsterIdArr": [
+        {
+          "id": 1,
+          "weight": 100
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 60,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 1,
+          "posWay": 0,
+          "num": 20
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "monsterIdArr": [
+        {
+          "id": 2,
+          "weight": 70
+        },
+        {
+          "id": 1,
+          "weight": 30
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 70,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 2,
+          "posWay": 0,
+          "num": 20
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "monsterIdArr": [
+        {
+          "id": 4,
+          "weight": 70
+        },
+        {
+          "id": 3,
+          "weight": 20
+        },
+        {
+          "id": 2,
+          "weight": 10
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 70,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 4,
+          "posWay": 0,
+          "num": 20
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "monsterIdArr": [
+        {
+          "id": 4,
+          "weight": 70
+        },
+        {
+          "id": 3,
+          "weight": 20
+        },
+        {
+          "id": 2,
+          "weight": 10
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 3,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 0,
+          "monsterId": 5,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 10,
+          "monsterId": 5,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 25,
+          "monsterId": 5,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 50,
+          "monsterId": 5,
+          "posWay": 0,
+          "num": 2
+        },
+        {
+          "startTime": 70,
+          "monsterId": 5,
+          "posWay": 0,
+          "num": 2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "monsterIdArr": [
+        {
+          "id": 18,
+          "weight": 50
+        },
+        {
+          "id": 6,
+          "weight": 50
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 6,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 20,
+          "monsterId": 6,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 40,
+          "monsterId": 6,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 70,
+          "monsterId": 6,
+          "posWay": 0,
+          "num": 20
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "monsterIdArr": [
+        {
+          "id": 7,
+          "weight": 70
+        },
+        {
+          "id": 6,
+          "weight": 30
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 10
+        },
+        {
+          "startTime": 0,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 10,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 25,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 25,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 10
+        },
+        {
+          "startTime": 50,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 2
+        },
+        {
+          "startTime": 50,
+          "monsterId": 6,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 50,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 10
+        },
+        {
+          "startTime": 70,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 2
+        },
+        {
+          "startTime": 70,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 10
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "monsterIdArr": [
+        {
+          "id": 8,
+          "weight": 40
+        },
+        {
+          "id": 7,
+          "weight": 30
+        },
+        {
+          "id": 6,
+          "weight": 30
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 8,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 0,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 0,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 10,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 10,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 25,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 25,
+          "monsterId": 8,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 25,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 10
+        },
+        {
+          "startTime": 50,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 50,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 10
+        },
+        {
+          "startTime": 50,
+          "monsterId": 8,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 70,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 70,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 10
+        },
+        {
+          "startTime": 70,
+          "monsterId": 8,
+          "posWay": 0,
+          "num": 20
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "monsterIdArr": [
+        {
+          "id": 8,
+          "weight": 40
+        },
+        {
+          "id": 7,
+          "weight": 30
+        },
+        {
+          "id": 6,
+          "weight": 30
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 40,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 11,
+          "posWay": 0,
+          "num": 2
+        },
+        {
+          "startTime": 0,
+          "monsterId": 5,
+          "posWay": 0,
+          "num": 2
+        },
+        {
+          "startTime": 10,
+          "monsterId": 18,
+          "posWay": 0,
+          "num": 10
+        },
+        {
+          "startTime": 25,
+          "monsterId": 9,
+          "posWay": 0,
+          "num": 2
+        },
+        {
+          "startTime": 30,
+          "monsterId": 8,
+          "posWay": 0,
+          "num": 25
+        }
+      ]
+    }
+  ],
+  "levelinfo2": [
+    {
+      "id": 1,
+      "monsterIdArr": [
+        {
+          "id": 21,
+          "weight": 100
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 15,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 60,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 21,
+          "posWay": 0,
+          "num": 15
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "monsterIdArr": [
+        {
+          "id": 12,
+          "weight": 70
+        },
+        {
+          "id": 21,
+          "weight": 30
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 15,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 70,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 21,
+          "posWay": 0,
+          "num": 15
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "monsterIdArr": [
+        {
+          "id": 21,
+          "weight": 30
+        },
+        {
+          "id": 12,
+          "weight": 30
+        },
+        {
+          "id": 15,
+          "weight": 40
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 70,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 21,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 0,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 10,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 20,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 40,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 55,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "monsterIdArr": [
+        {
+          "id": 21,
+          "weight": 70
+        },
+        {
+          "id": 12,
+          "weight": 15
+        },
+        {
+          "id": 20,
+          "weight": 10
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 12,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 14,
+          "posWay": 0,
+          "num": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "monsterIdArr": [
+        {
+          "id": 19,
+          "weight": 100
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 19,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 16,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 25,
+          "monsterId": 16,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 45,
+          "monsterId": 16,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 60,
+          "monsterId": 16,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "monsterIdArr": [
+        {
+          "id": 19,
+          "weight": 100
+        }
+      ],
+      "time": 1.5,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 19,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 16,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 25,
+          "monsterId": 16,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 45,
+          "monsterId": 16,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 60,
+          "monsterId": 16,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "monsterIdArr": [
+        {
+          "id": 19,
+          "weight": 100
+        }
+      ],
+      "time": 1.2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 19,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 1000,
+          "posWay": 0,
+          "num": 2
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "monsterIdArr": [
+        {
+          "id": 19,
+          "weight": 40
+        },
+        {
+          "id": 21,
+          "weight": 30
+        },
+        {
+          "id": 12,
+          "weight": 30
+        }
+      ],
+      "time": 1.1,
+      "num": 4,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 40,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 17,
+          "posWay": 0,
+          "num": 1
+        },
+        {
+          "startTime": 10,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 20,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 30,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 40,
+          "monsterId": 15,
+          "posWay": 0,
+          "num": 5
+        }
+      ]
+    }
+  ],
+  "levelinfo3": [
+    {
+      "id": 1,
+      "monsterIdArr": [
+        {
+          "id": 20,
+          "weight": 100
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 15,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 60,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 20,
+          "posWay": 0,
+          "num": 15
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "monsterIdArr": [
+        {
+          "id": 20,
+          "weight": 70
+        },
+        {
+          "id": 13,
+          "weight": 30
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 15,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 70,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 21,
+          "posWay": 0,
+          "num": 20
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "monsterIdArr": [
+        {
+          "id": 20,
+          "weight": 50
+        },
+        {
+          "id": 13,
+          "weight": 50
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 70,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 20,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 0,
+          "monsterId": 3000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 10,
+          "monsterId": 3000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 20,
+          "monsterId": 3000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 40,
+          "monsterId": 3000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 55,
+          "monsterId": 3000,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "monsterIdArr": [
+        {
+          "id": 20,
+          "weight": 70
+        },
+        {
+          "id": 13,
+          "weight": 15
+        },
+        {
+          "id": 3000,
+          "weight": 10
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 20,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 25,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 35,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 60,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "monsterIdArr": [
+        {
+          "id": 25,
+          "weight": 100
+        }
+      ],
+      "time": 2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 25,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 25,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 45,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 60,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "monsterIdArr": [
+        {
+          "id": 25,
+          "weight": 100
+        }
+      ],
+      "time": 1.5,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 25,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 25,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 45,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 60,
+          "monsterId": 22,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "monsterIdArr": [
+        {
+          "id": 25,
+          "weight": 100
+        }
+      ],
+      "time": 1.2,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 25,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 23,
+          "posWay": 0,
+          "num": 2
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "monsterIdArr": [
+        {
+          "id": 25,
+          "weight": 40
+        },
+        {
+          "id": 22,
+          "weight": 30
+        },
+        {
+          "id": 13,
+          "weight": 30
+        }
+      ],
+      "time": 1.1,
+      "num": 4,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 40,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 24,
+          "posWay": 0,
+          "num": 1
+        }
+      ]
+    }
+  ],
+  "levelinfo4": [
+    {
+      "id": 1,
+      "monsterIdArr": [
+        {
+          "id": 30,
+          "weight": 100
+        }
+      ],
+      "time": 2,
+      "num": 5,
+      "minNum": 10,
+      "fixNum": 20,
+      "fightMaxMonsterNum": 30,
+      "totalTime": 60,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 30,
+          "posWay": 0,
+          "num": 25
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "monsterIdArr": [
+        {
+          "id": 30,
+          "weight": 100
+        }
+      ],
+      "time": 1.6,
+      "num": 4,
+      "minNum": 10,
+      "fixNum": 20,
+      "fightMaxMonsterNum": 30,
+      "totalTime": 70,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 30,
+          "posWay": 0,
+          "num": 25
+        },
+        {
+          "startTime": 20,
+          "monsterId": 30,
+          "posWay": 0,
+          "num": 25
+        },
+        {
+          "startTime": 40,
+          "monsterId": 30,
+          "posWay": 0,
+          "num": 25
+        },
+        {
+          "startTime": 60,
+          "monsterId": 30,
+          "posWay": 0,
+          "num": 25
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "monsterIdArr": [
+        {
+          "id": 30,
+          "weight": 70
+        },
+        {
+          "id": 4000,
+          "weight": 30
+        }
+      ],
+      "time": 1.7,
+      "num": 4,
+      "minNum": 5,
+      "fixNum": 25,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 70,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 30,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 0,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 10,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 20,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 40,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 55,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "monsterIdArr": [
+        {
+          "id": 30,
+          "weight": 70
+        },
+        {
+          "id": 13,
+          "weight": 15
+        },
+        {
+          "id": 4000,
+          "weight": 10
+        }
+      ],
+      "time": 1.5,
+      "num": 8,
+      "minNum": 5,
+      "fixNum": 25,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 20,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 25,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 35,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 5
+        },
+        {
+          "startTime": 60,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "monsterIdArr": [
+        {
+          "id": 30,
+          "weight": 100
+        }
+      ],
+      "time": 1.2,
+      "num": 8,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 25,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 25,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 45,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 60,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "monsterIdArr": [
+        {
+          "id": 30,
+          "weight": 100
+        }
+      ],
+      "time": 1,
+      "num": 8,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 25,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 25,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 45,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        },
+        {
+          "startTime": 60,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "monsterIdArr": [
+        {
+          "id": 25,
+          "weight": 100
+        }
+      ],
+      "time": 0.8,
+      "num": 8,
+      "minNum": 5,
+      "fixNum": 10,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 80,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 25,
+          "posWay": 0,
+          "num": 20
+        },
+        {
+          "startTime": 5,
+          "monsterId": 4000,
+          "posWay": 0,
+          "num": 2
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "monsterIdArr": [
+        {
+          "id": 30,
+          "weight": 40
+        },
+        {
+          "id": 25,
+          "weight": 30
+        },
+        {
+          "id": 22,
+          "weight": 30
+        }
+      ],
+      "time": 0.8,
+      "num": 4,
+      "fightMaxMonsterNum": 25,
+      "totalTime": 40,
+      "posWay": 0,
+      "planArr": [
+        {
+          "startTime": 0,
+          "monsterId": 10,
+          "posWay": 0,
+          "num": 2
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "id": 1,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "audio": "skillNlgj",
+      "name": "普通攻击",
+      "info": "向敌人发射冲击波",
+      "bulletId": 8,
+      "num": 0,
+      "cd": 3,
+      "duration": 0,
+      "script": "SkillNlgjComponent"
+    },
+    {
+      "id": 2,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "audio": "skillShengji",
+      "name": "升级攻击",
+      "info": "向四周发出爆炸",
+      "bulletId": 9,
+      "num": 0,
+      "cd": 0,
+      "duration": 0,
+      "script": "SkillNqbfComponent"
+    },
+    {
+      "id": 3,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "audio": "skillShandian",
+      "name": "闪电",
+      "info": "向四周发出闪电",
+      "bulletId": 10,
+      "num": 0,
+      "cd": 7,
+      "duration": 0,
+      "script": "SkillShanDianComponent"
+    },
+    {
+      "id": 4,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "name": "跟踪弹",
+      "info": "跟踪敌人",
+      "bulletId": 11,
+      "num": 0,
+      "cd": 8,
+      "duration": 0,
+      "script": "SkillGenZonDanComponent"
+    },
+    {
+      "id": 5,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "name": "防护罩",
+      "info": "对附近的敌人造成伤害",
+      "bulletId": 12,
+      "num": 0,
+      "cd": 0,
+      "duration": 0,
+      "script": "SkillFanHuZhangComponent"
+    },
+    {
+      "id": 6,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "name": "转盘",
+      "info": "对附近的敌人造成伤害",
+      "bulletId": 13,
+      "num": 0,
+      "cd": 7,
+      "duration": 3.5,
+      "script": "SkillZhuanPanComponent"
+    },
+    {
+      "id": 7,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "name": "投掷物",
+      "info": "对附近的敌人造成伤害",
+      "bulletId": 14,
+      "num": 0,
+      "cd": 6,
+      "duration": 0,
+      "script": "SkillTouZhiWuComponent"
+    },
+    {
+      "id": 8,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "name": "飞镖",
+      "info": "对附近的敌人造成伤害",
+      "bulletId": 15,
+      "num": 0,
+      "cd": 7,
+      "duration": 0,
+      "script": "SkillFeiBiaoComponent"
+    },
+    {
+      "id": 9,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "name": "反弹波",
+      "info": "对附近的敌人造成伤害",
+      "bulletId": 16,
+      "num": 0,
+      "cd": 8,
+      "duration": 4,
+      "script": "SkillFanTanBoComponent"
+    },
+    {
+      "id": 10,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "audio": "skillDggb",
+      "name": "动感光波",
+      "info": "对附近的敌人造成伤害",
+      "bulletId": 17,
+      "num": 0,
+      "cd": 5,
+      "duration": 2.5,
+      "script": "SkillDongGanGuangBoComponent"
+    },
+    {
+      "id": 11,
+      "type": 1,
+      "lv": 1,
+      "icon": "",
+      "audio": "skillNlgj",
+      "name": "普通攻击",
+      "info": "向敌人发射冲击波",
+      "bulletId": 7,
+      "num": 0,
+      "cd": 0.6,
+      "duration": 0,
+      "script": "SkillXiaoDaoComponent"
+    }
+  ],
+  "passLevelAward": [
+    {
+      "id": 1,
+      "name": "金币",
+      "icon": "common/award/award-coin-icon",
+      "descript": "<color=#ffffff>增加<color=#ffff00>200</color>金币</color>",
+      "val": 200
+    },
+    {
+      "id": 2,
+      "name": "血量",
+      "icon": "common/award/award-hp-icon",
+      "descript": "<color=#ffffff>恢复<color=#ffff00>15%</color>血量</color>",
+      "val": 0.15
+    },
+    {
+      "id": 3,
+      "name": "能量",
+      "icon": "common/award/award-power-icon",
+      "descript": "<color=#ffffff>增加<color=#ffff00>30%</color>能量</color>",
+      "val": 0.3
+    }
+  ],
+  "upgradeAward": [
+    {
+      "id": 100,
+      "type": 1,
+      "isActive": false,
+      "skillId": 1100,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "普攻强化",
+      "icon": "common/award/award-qhpg-icon",
+      "descript": "<color=#ffffff>基础攻击力提升</color>\n<color=#ffff00>+5%</color>",
+      "val": 5
+    },
+    {
+      "id": 101,
+      "type": 1,
+      "isActive": false,
+      "skillId": 1100,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "普攻强化",
+      "icon": "common/award/award-qhpg-icon",
+      "descript": "<color=#ffffff>基础攻击力提升</color>\n<color=#ffff00>+8%</color>",
+      "val": 8
+    },
+    {
+      "id": 102,
+      "type": 1,
+      "isActive": false,
+      "skillId": 1100,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "普攻强化",
+      "icon": "common/award/award-qhpg-icon",
+      "descript": "<color=#ffffff>基础攻击力提升</color>\n<color=#ffff00>+10%</color>",
+      "val": 10
+    },
+    {
+      "id": 103,
+      "type": 2,
+      "isActive": false,
+      "skillId": 1101,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "移动强化",
+      "icon": "common/award/award-move-icon",
+      "descript": "<color=#ffffff>提升移速速度</color>\n<color=#ffff00>+5%</color>",
+      "val": 5
+    },
+    {
+      "id": 104,
+      "type": 2,
+      "isActive": false,
+      "skillId": 1101,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "移动强化",
+      "icon": "common/award/award-move-icon",
+      "descript": "<color=#ffffff>提升移速速度</color>\n<color=#ffff00>+10%</color>",
+      "val": 10
+    },
+    {
+      "id": 105,
+      "type": 2,
+      "isActive": false,
+      "skillId": 1101,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "移动强化",
+      "icon": "common/award/award-move-icon",
+      "descript": "<color=#ffffff>提升移速速度</color>\n<color=#ffff00>+20%</color>",
+      "val": 20
+    },
+    {
+      "id": 106,
+      "type": 3,
+      "isActive": false,
+      "skillId": 1102,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "能量强化",
+      "icon": "common/award/award-power-icon",
+      "descript": "<color=#ffffff>提升能量</color>\n<color=#ffff00>+5%</color>",
+      "val": 5
+    },
+    {
+      "id": 107,
+      "type": 3,
+      "isActive": false,
+      "skillId": 1102,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "能量强化",
+      "icon": "common/award/award-power-icon",
+      "descript": "<color=#ffffff>提升能量</color>\n<color=#ffff00>+8%</color>",
+      "val": 8
+    },
+    {
+      "id": 108,
+      "type": 3,
+      "isActive": false,
+      "skillId": 1102,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "能量强化",
+      "icon": "common/award/award-power-icon",
+      "descript": "<color=#ffffff>提升能量</color>\n<color=#ffff00>+10%</color>",
+      "val": 10
+    },
+    {
+      "id": 112,
+      "type": 5,
+      "isActive": false,
+      "skillId": 1104,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "减少CD",
+      "icon": "common/award/award-cd-icon",
+      "descript": "<color=#ffffff>减少技能冷却</color>\n<color=#ffff00>-5%</color>",
+      "val": 5
+    },
+    {
+      "id": 113,
+      "type": 5,
+      "isActive": false,
+      "skillId": 1104,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "减少CD",
+      "icon": "common/award/award-cd-icon",
+      "descript": "<color=#ffffff>减少技能冷却</color>\n<color=#ffff00>-8%</color>",
+      "val": 8
+    },
+    {
+      "id": 114,
+      "type": 5,
+      "isActive": false,
+      "skillId": 1104,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "减少CD",
+      "icon": "common/award/award-cd-icon",
+      "descript": "<color=#ffffff>减少技能冷却</color>\n<color=#ffff00>10%</color>",
+      "val": 10
+    },
+    {
+      "id": 1000,
+      "type": 200,
+      "isActive": false,
+      "skillId": 1200,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "免伤",
+      "icon": "common/award/award-mianshang-icon",
+      "descript": "<color=#ffffff>减少受到的伤害</color>\n<color=#ffff00>+10%</color>",
+      "val": 10
+    },
+    {
+      "id": 1001,
+      "type": 200,
+      "isActive": false,
+      "skillId": 1200,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "免伤",
+      "icon": "common/award/award-mianshang-icon",
+      "descript": "<color=#ffffff>减少受到的伤害</color>\n<color=#ffff00>+20%</color>",
+      "val": 20
+    },
+    {
+      "id": 1002,
+      "type": 200,
+      "isActive": false,
+      "skillId": 1200,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "免伤",
+      "icon": "common/award/award-mianshang-icon",
+      "descript": "<color=#ffffff>减少受到的伤害</color>\n<color=#ffff00>50%</color>",
+      "val": 50
+    },
+    {
+      "id": 1003,
+      "type": 201,
+      "isActive": false,
+      "skillId": 1201,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "血量上限",
+      "icon": "common/award/award-maxhp-icon",
+      "descript": "<color=#ffffff>提升最大血量</color>\n<color=#ffff00>+20%</color>",
+      "val": 20
+    },
+    {
+      "id": 1004,
+      "type": 201,
+      "isActive": false,
+      "skillId": 1201,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "血量上限",
+      "icon": "common/award/award-maxhp-icon",
+      "descript": "<color=#ffffff>提升最大血量</color>\n<color=#ffff00>+50%</color>",
+      "val": 50
+    },
+    {
+      "id": 1005,
+      "type": 201,
+      "isActive": false,
+      "skillId": 1201,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "血量上限",
+      "icon": "common/award/award-maxhp-icon",
+      "descript": "<color=#ffffff>提升最大血量</color>\n<color=#ffff00>100%</color>",
+      "val": 100
+    },
+    {
+      "id": 1006,
+      "type": 202,
+      "isActive": false,
+      "skillId": 1202,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "金币收益",
+      "icon": "common/award/award-addcoin-icon",
+      "descript": "<color=#ffffff>提升金币收益</color>\n<color=#ffff00>+20%</color>",
+      "val": 20
+    },
+    {
+      "id": 1007,
+      "type": 202,
+      "isActive": false,
+      "skillId": 1202,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "金币收益",
+      "icon": "common/award/award-maxhp-icon",
+      "descript": "<color=#ffffff>提升金币收益</color>\n<color=#ffff00>+50%</color>",
+      "val": 50
+    },
+    {
+      "id": 1008,
+      "type": 202,
+      "isActive": false,
+      "skillId": 1202,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "金币收益",
+      "icon": "common/award/award-maxhp-icon",
+      "descript": "<color=#ffffff>提升金币收益</color>\n<color=#ffff00>100%</color>",
+      "val": 100
+    },
+    {
+      "id": 900,
+      "type": 100,
+      "isActive": false,
+      "skillId": 1105,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "出血",
+      "quality": 2,
+      "icon": "common/award/award-chuxue-icon",
+      "descript": "<color=#ffffff>附加出血效果</color>\n<color=#ffff00>敌人持续掉血</color>",
+      "val": 5,
+      "val1": 30
+    },
+    {
+      "id": 901,
+      "type": 100,
+      "isActive": false,
+      "skillId": 1105,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "出血",
+      "quality": 2,
+      "icon": "common/award/award-chuxue-icon",
+      "descript": "<color=#ffffff>出血效果增强</color>\n<color=#ffff00>+5%</color>",
+      "val": 5
+    },
+    {
+      "id": 902,
+      "type": 100,
+      "isActive": false,
+      "skillId": 1105,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "出血",
+      "quality": 2,
+      "icon": "common/award/award-chuxue-icon",
+      "descript": "<color=#ffffff>出血效果增强</color>\n<color=#ffff00>+10%</color>",
+      "val": 10
+    },
+    {
+      "id": 903,
+      "type": 101,
+      "isActive": false,
+      "skillId": 1106,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "眩晕",
+      "quality": 2,
+      "icon": "common/award/award-xuanyun-icon",
+      "descript": "<color=#ffffff>附加眩晕效果</color>\n<color=#ffff00>控制敌人</color>",
+      "val": 3,
+      "val1": 30
+    },
+    {
+      "id": 904,
+      "type": 101,
+      "isActive": false,
+      "skillId": 1106,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "眩晕",
+      "quality": 2,
+      "icon": "common/award/award-xuanyun-icon",
+      "descript": "<color=#ffffff>眩晕效果增强</color>\n<color=#ffff00>+5%</color>",
+      "val": 5
+    },
+    {
+      "id": 905,
+      "type": 101,
+      "isActive": false,
+      "skillId": 1106,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "眩晕",
+      "quality": 2,
+      "icon": "common/award/award-xuanyun-icon",
+      "descript": "<color=#ffffff>眩晕效果增强</color>\n<color=#ffff00>+10%</color>",
+      "val": 10
+    },
+    {
+      "id": 906,
+      "type": 102,
+      "isActive": false,
+      "skillId": 1107,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "感电",
+      "quality": 2,
+      "icon": "common/award/award-gandian-icon",
+      "descript": "<color=#ffffff>附加感电效果</color>\n<color=#ffff00>双倍伤害</color>",
+      "val": 3,
+      "val1": 30
+    },
+    {
+      "id": 907,
+      "type": 102,
+      "isActive": false,
+      "skillId": 1107,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "感电",
+      "quality": 2,
+      "icon": "common/award/award-gandian-icon",
+      "descript": "<color=#ffffff>感电效果增强</color>\n<color=#ffff00>+5%</color>",
+      "val": 5
+    },
+    {
+      "id": 908,
+      "type": 102,
+      "isActive": false,
+      "skillId": 1107,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "感电",
+      "quality": 2,
+      "icon": "common/award/award-gandian-icon",
+      "descript": "<color=#ffffff>感电效果增强</color>\n<color=#ffff00>+10%</color>",
+      "val": 10
+    },
+    {
+      "id": 109,
+      "type": 4,
+      "isActive": true,
+      "skillId": 1,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "光波攻击",
+      "icon": "common/award/award-ptgj-icon",
+      "descript": "<color=#ffffff>发射光波攻击</color>\n<color=#ffff00>可穿透敌人</color>",
+      "val": 2
+    },
+    {
+      "id": 110,
+      "type": 4,
+      "isActive": true,
+      "skillId": 1,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "光波强化",
+      "icon": "common/award/award-ptgj-icon",
+      "descript": "<color=#ffffff>增加光波数量</color>\n<color=#ffff00>+2</color>",
+      "val": 2
+    },
+    {
+      "id": 111,
+      "type": 4,
+      "isActive": true,
+      "skillId": 1,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "光波强化",
+      "icon": "common/award/award-ptgj-icon",
+      "descript": "<color=#ffffff>增加大量光波</color>\n<color=#ffff00>+5</color>",
+      "val": 0
+    },
+    {
+      "id": 909,
+      "type": 103,
+      "isActive": false,
+      "skillId": 1108,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "暴走",
+      "quality": 2,
+      "icon": "common/award/award-baozou-icon",
+      "descript": "<color=#ffffff>进入暴走状态</color>\n<color=#ffff00>疯狂攻击模式</color>",
+      "val": 3
+    },
+    {
+      "id": 910,
+      "type": 103,
+      "isActive": false,
+      "skillId": 1108,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "暴走",
+      "quality": 2,
+      "icon": "common/award/award-baozou-icon",
+      "descript": "<color=#ffffff>暴走效果增强</color>\n<color=#ffff00>+2</color>",
+      "val": 2
+    },
+    {
+      "id": 911,
+      "type": 103,
+      "isActive": false,
+      "skillId": 1108,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "暴走",
+      "quality": 2,
+      "icon": "common/award/award-baozou-icon",
+      "descript": "<color=#ffffff>暴走效果增强</color>\n<color=#ffff00>+4</color>",
+      "val": 4
+    },
+    {
+      "id": 115,
+      "type": 6,
+      "isActive": true,
+      "skillId": 3,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "天雷",
+      "icon": "common/award/award-shandian-icon",
+      "descript": "<color=#ffffff>天雷冲击</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 116,
+      "type": 6,
+      "isActive": true,
+      "skillId": 3,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "天雷",
+      "icon": "common/award/award-shandian-icon",
+      "descript": "<color=#ffffff>增加天雷数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 117,
+      "type": 6,
+      "isActive": true,
+      "skillId": 3,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "天雷",
+      "icon": "common/award/award-shandian-icon",
+      "descript": "<color=#ffffff>增加天雷数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 118,
+      "type": 7,
+      "isActive": true,
+      "skillId": 4,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "跟踪弹",
+      "icon": "common/award/award-gzd-icon",
+      "descript": "<color=#ffffff>发射跟踪子弹</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 119,
+      "type": 7,
+      "isActive": true,
+      "skillId": 4,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "跟踪弹",
+      "icon": "common/award/award-gzd-icon",
+      "descript": "<color=#ffffff>增加子弹数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 120,
+      "type": 7,
+      "isActive": true,
+      "skillId": 4,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "跟踪弹",
+      "icon": "common/award/award-gzd-icon",
+      "descript": "<color=#ffffff>增加子弹数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 121,
+      "type": 8,
+      "isActive": true,
+      "skillId": 5,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "防护罩",
+      "icon": "common/award/award-fhz-icon",
+      "descript": "<color=#ffffff>造成范围伤害</color>\n<color=#ffff00></color>",
+      "val": 0
+    },
+    {
+      "id": 122,
+      "type": 8,
+      "isActive": true,
+      "skillId": 5,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "防护罩",
+      "icon": "common/award/award-fhz-icon",
+      "descript": "<color=#ffffff>增加防护范围</color>\n<color=#ffff00>+10%</color>",
+      "val": 10
+    },
+    {
+      "id": 123,
+      "type": 8,
+      "isActive": true,
+      "skillId": 5,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "防护罩",
+      "icon": "common/award/award-fhz-icon",
+      "descript": "<color=#ffffff>增加防护范围\n增加高额伤害</color>\n<color=#ffff00>+20%</color>",
+      "val": 20
+    },
+    {
+      "id": 124,
+      "type": 9,
+      "isActive": true,
+      "skillId": 6,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "旋转飞刀",
+      "icon": "common/award/award-zhuanpan-icon",
+      "descript": "<color=#ffffff>周围生成飞剑</color>\n<color=#ffff00>可抵挡子弹</color>",
+      "val": 3
+    },
+    {
+      "id": 125,
+      "type": 9,
+      "isActive": true,
+      "skillId": 6,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "旋转飞刀",
+      "icon": "common/award/award-zhuanpan-icon",
+      "descript": "<color=#ffffff>增加飞剑数量</color>\n<color=#ffff00>+2</color>",
+      "val": 2
+    },
+    {
+      "id": 126,
+      "type": 9,
+      "isActive": true,
+      "skillId": 6,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "旋转飞刀",
+      "icon": "common/award/award-zhuanpan-icon",
+      "descript": "<color=#ffffff>增加飞剑数量\n提升旋转速度</color>\n<color=#ffff00>+30%</color>",
+      "val": 2,
+      "val1": 15
+    },
+    {
+      "id": 127,
+      "type": 10,
+      "isActive": true,
+      "skillId": 7,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "投掷物",
+      "icon": "common/award/award-tzw-icon",
+      "descript": "<color=#ffffff>丢出投掷物</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 128,
+      "type": 10,
+      "isActive": true,
+      "skillId": 7,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "投掷物",
+      "icon": "common/award/award-tzw-icon",
+      "descript": "<color=#ffffff>增加投掷数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 129,
+      "type": 10,
+      "isActive": true,
+      "skillId": 7,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "投掷物",
+      "icon": "common/award/award-tzw-icon",
+      "descript": "<color=#ffffff>增加投掷数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 130,
+      "type": 11,
+      "isActive": true,
+      "skillId": 8,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "飞镖",
+      "icon": "common/award/award-feibiao-icon",
+      "descript": "<color=#ffffff>回旋飞镖攻击</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 131,
+      "type": 11,
+      "isActive": true,
+      "skillId": 8,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "飞镖",
+      "icon": "common/award/award-feibiao-icon",
+      "descript": "<color=#ffffff>增加飞镖数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 132,
+      "type": 11,
+      "isActive": true,
+      "skillId": 8,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "飞镖",
+      "icon": "common/award/award-feibiao-icon",
+      "descript": "<color=#ffffff>增加飞镖数量\n增加攻击范围</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 133,
+      "type": 12,
+      "isActive": true,
+      "skillId": 9,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "反弹波",
+      "icon": "common/award/award-fantanbo-icon",
+      "descript": "<color=#ffffff>发射反弹波</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 134,
+      "type": 12,
+      "isActive": true,
+      "skillId": 9,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "反弹波",
+      "icon": "common/award/award-fantanbo-icon",
+      "descript": "<color=#ffffff>增加反弹波数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 135,
+      "type": 12,
+      "isActive": true,
+      "skillId": 9,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "反弹波",
+      "icon": "common/award/award-fantanbo-icon",
+      "descript": "<color=#ffffff>增加反弹波数量\n增加反弹波速度</color>\n<color=#ffff00>+1</color>",
+      "val": 1,
+      "val1": 20
+    },
+    {
+      "id": 136,
+      "type": 13,
+      "isActive": true,
+      "skillId": 10,
+      "lv": 1,
+      "maxLv": 3,
+      "name": "动感光波",
+      "icon": "common/award/award-dggb-icon",
+      "descript": "<color=#ffffff>发射激光攻击</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 137,
+      "type": 13,
+      "isActive": true,
+      "skillId": 10,
+      "lv": 2,
+      "maxLv": 3,
+      "name": "动感光波",
+      "icon": "common/award/award-dggb-icon",
+      "descript": "<color=#ffffff>增加激光数量</color>\n<color=#ffff00>+1</color>",
+      "val": 1
+    },
+    {
+      "id": 138,
+      "type": 13,
+      "isActive": true,
+      "skillId": 10,
+      "lv": 3,
+      "maxLv": 3,
+      "name": "动感光波",
+      "icon": "common/award/award-dggb-icon",
+      "descript": "<color=#ffffff>增加激光数量\n增加持续时间</color>\n<color=#ffff00>+1</color>",
+      "val": 1,
+      "val1": 30
+    }
+  ],
+  "skillUpgrade": [
+    {
+      "id": 1,
+      "isActive": false,
+      "name": "普攻强化",
+      "icon": "common/award/award-qhpg-icon",
+      "descript": "<color=#D2E218>基础攻击力提升</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 2,
+      "isActive": false,
+      "name": "移动强化",
+      "icon": "common/award/award-move-icon",
+      "descript": "<color=#D2E218>提升移速速度</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 3,
+      "isActive": false,
+      "name": "能量强化",
+      "icon": "common/award/award-power-icon",
+      "descript": "<color=#D2E218>提升能量</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 4,
+      "isActive": true,
+      "name": "光波攻击",
+      "icon": "common/award/award-ptgj-icon",
+      "descript": "<color=#D2E218>发射光波攻击</color> <color=#ffff00>可穿透敌人</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 5,
+      "isActive": false,
+      "name": "减少CD",
+      "icon": "common/award/award-cd-icon",
+      "descript": "<color=#D2E218>减少技能冷却</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 6,
+      "isActive": true,
+      "name": "天雷",
+      "icon": "common/award/award-shandian-icon",
+      "descript": "<color=#D2E218>从天降落天雷冲击</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 7,
+      "isActive": true,
+      "name": "跟踪弹",
+      "icon": "common/award/award-gzd-icon",
+      "descript": "<color=#D2E218>发射跟踪弹追踪敌人</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 8,
+      "isActive": true,
+      "name": "防护罩",
+      "icon": "common/award/award-fhz-icon",
+      "descript": "<color=#D2E218>造成范围伤害</color>\n<color=#ffff00></color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 9,
+      "isActive": true,
+      "name": "旋转飞刀",
+      "icon": "common/award/award-zhuanpan-icon",
+      "descript": "<color=#D2E218>周围生成飞剑</color> <color=#ffff00>可抵挡子弹</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 10,
+      "isActive": true,
+      "name": "投掷物",
+      "icon": "common/award/award-tzw-icon",
+      "descript": "<color=#D2E218>丢出投掷物</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 11,
+      "isActive": true,
+      "name": "飞镖",
+      "icon": "common/award/award-feibiao-icon",
+      "descript": "<color=#D2E218>回旋飞镖攻击</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 12,
+      "isActive": true,
+      "name": "反弹波",
+      "icon": "common/award/award-fantanbo-icon",
+      "descript": "<color=#D2E218>发射反弹波</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 13,
+      "isActive": true,
+      "name": "动感光波",
+      "icon": "common/award/award-dggb-icon",
+      "descript": "<color=#D2E218>发射激光攻击</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 100,
+      "isActive": false,
+      "name": "出血",
+      "icon": "common/award/award-chuxue-icon",
+      "descript": "<color=#D2E218>附加出血效果</color> <color=#ffff00>敌人持续掉血</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 101,
+      "isActive": false,
+      "name": "眩晕",
+      "icon": "common/award/award-xuanyun-icon",
+      "descript": "<color=#D2E218>附加眩晕效果</color>\n<color=#ffff00>控制敌人</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 102,
+      "isActive": false,
+      "name": "感电",
+      "icon": "common/award/award-gandian-icon",
+      "descript": "<color=#D2E218>附加感电效果</color> <color=#ffff00>双倍伤害</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 103,
+      "isActive": true,
+      "name": "暴走",
+      "icon": "common/award/award-baozou-icon",
+      "descript": "<color=#D2E218>进入暴走状态</color> <color=#ffff00>疯狂攻击模式</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 200,
+      "isActive": false,
+      "name": "免伤",
+      "icon": "common/award/award-mianshang-icon",
+      "descript": "<color=#D2E218>减少受到的伤害</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 201,
+      "isActive": false,
+      "name": "血量上限",
+      "icon": "common/award/award-maxhp-icon",
+      "descript": "<color=#D2E218>提升血量上限最大值</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    },
+    {
+      "id": 202,
+      "isActive": false,
+      "name": "金币收益",
+      "icon": "common/award/award-addcoin-icon",
+      "descript": "<color=#D2E218>提升金币收益</color>",
+      "level0": 0,
+      "level1": 2,
+      "level2": 5,
+      "level3": 10,
+      "level4": 15,
+      "level5": 30
+    }
+  ],
+  "weapon": [
+    {
+      "id": 8,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "嗜血之刃",
+      "info": "",
+      "icon": "weapon_xixue_icon",
+      "showIcon": "weapon/weapon_xixue_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>敌人死亡时附加<color=#F5FF00>吸血</color>效果,提供高额续航</color>",
+      "bginfo": "<color=#11B3FF>一定要活着回来</color>",
+      "audio": null
+    },
+    {
+      "id": 9,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "吞噬之戒",
+      "info": "",
+      "icon": "weapon_tszj_icon",
+      "showIcon": "weapon/weapon_tszj_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>自动吸收掉落的<color=#F5FF00>水晶与金币</color>,提供快速升级</color>",
+      "bginfo": "<color=#11B3FF>我将吞噬一切...</color>",
+      "audio": null
+    },
+    {
+      "id": 10,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "裂影坠链",
+      "info": "",
+      "icon": "weapon_lyzl_icon",
+      "showIcon": "weapon/weapon_lyzl_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>战斗时提升较高<color=#F5FF00>暴击</color>效果</color>",
+      "bginfo": "<color=#11B3FF>暗影石打磨，易打出突发暴击。</color>",
+      "audio": null
+    },
+    {
+      "id": 11,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "血棘反甲",
+      "info": "",
+      "icon": "weapon_xjfj_icon",
+      "showIcon": "weapon/weapon_xjfj_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>受到伤害时<color=#F5FF00>反弹伤害</color>效果</color>",
+      "bginfo": "<color=#11B3FF>熔铸尖刺的粗铁重甲</color>",
+      "audio": null
+    },
+    {
+      "id": 12,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "小无影",
+      "info": "",
+      "icon": "weapon_wuying_icon",
+      "showIcon": "weapon/weapon_wuying_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>攻击时附加<color=#F5FF00>30%伤害</color>效果</color>",
+      "bginfo": "<color=#11B3FF>无敌是多少寂寞</color>",
+      "audio": null
+    },
+    {
+      "id": 13,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "能源水晶",
+      "icon": "weapon_jysq_icon",
+      "showIcon": "weapon/weapon_jysq_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>装备后，每次开局时生成<color=#F5FF00>大量</color>经验水晶</color>",
+      "bginfo": "<color=#11B3FF>失落星际先民遗留的能量核心</color>",
+      "audio": null
+    },
+    {
+      "id": 14,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "枯命护肩",
+      "info": "",
+      "icon": "weapon_kmhj_icon",
+      "showIcon": "weapon/weapon_kmhj_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc><color=#F5FF00>血量越低,伤害越高</color></color> ",
+      "bginfo": "<color=#11B3FF>缓慢侵蚀使用者的灵魂</color>x",
+      "audio": null
+    },
+    {
+      "id": 15,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "掠影夜行靴",
+      "info": "",
+      "icon": "weapon_yyyxx_icon",
+      "showIcon": "weapon/weapon_yyyxx_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>战斗时提供高额<color=#F5FF00>移动速度</color></color>",
+      "bginfo": "<color=#11B3FF>暗影秘术加持，穿梭敌阵如入无人之境。</color>",
+      "audio": null
+    },
+    {
+      "id": 16,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "穿魂弑杀刀",
+      "info": "",
+      "icon": "weapon_chssd_icon",
+      "showIcon": "weapon/weapon_chssd_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>普通攻击可对敌人造成<color=#F5FF00>穿透</color>效果</color>",
+      "bginfo": "<color=#11B3FF>刃带阴煞，可穿透肉身防御</color>",
+      "audio": null
+    },
+    {
+      "id": 17,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "噬魂零冷戒",
+      "info": "",
+      "bginfo": "",
+      "icon": "weapon_shllj_icon",
+      "showIcon": "weapon/weapon_shllj_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>减少所有技能<color=#F5FF00>冷却</color>效果</color>",
+      "bgDesc": "<color=#11B3FF>高额冷却缩减，技能释放频率暴涨</color>",
+      "audio": null
+    },
+    {
+      "id": 18,
+      "type": 1,
+      "lv": 1,
+      "qualityType": 2,
+      "name": "血愈护肩",
+      "info": "",
+      "icon": "weapon_wyhj_icon",
+      "showIcon": "weapon/weapon_wyhj_icon",
+      "prefab": null,
+      "atkTime": null,
+      "bulletId": null,
+      "atk": 0,
+      "addAtk": 10,
+      "addHp": 20,
+      "addCirt": 5,
+      "propDesc": "<color=#F5FF00>攻击力 +10</color>\n<color=#F5FF00>生命力 +20</color>\n<color=#F5FF00>暴击率 +5</color>\n<color=#ccc>战斗时原地不动将<color=#F5FF00>恢复生命值</color>效果</color>",
+      "bginfo": "<color=#11B3FF>提升生命恢复，战斗中亦可稳定回血</color>",
+      "audio": null
+    }
+  ],
+  "bullet": [
+    {
+      "id": 7,
+      "name": "小刀攻击-子弹",
+      "prefab": "bullet_skill_xiaodao",
+      "speed": 1800,
+      "atk": 70,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 8,
+      "name": "光波攻击-子弹",
+      "prefab": "bullet_skill_ngjz",
+      "speed": 1500,
+      "atk": 0,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 9,
+      "name": "怒气爆发-子弹",
+      "prefab": "bullet_skill_nqbf",
+      "speed": 0,
+      "atk": 0,
+      "beatBackDistince": 50,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 10,
+      "name": "闪电-子弹",
+      "prefab": "bullet_skill_shandian",
+      "speed": 0,
+      "atk": 80,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 11,
+      "name": "跟踪弹-子弹",
+      "prefab": "bullet_skill_genzondan",
+      "speed": 1000,
+      "atk": 80,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 12,
+      "name": "防护罩-子弹",
+      "prefab": "bullet_skill_fanhuzhao",
+      "speed": 0,
+      "atk": 30,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 13,
+      "name": "转盘-子弹",
+      "prefab": "bullet_skill_zhuanpan",
+      "speed": 0,
+      "atk": 40,
+      "beatBackDistince": 0,
+      "audio": "hitMonster",
+      "clearBulletFlag": true
+    },
+    {
+      "id": 14,
+      "name": "投掷物-子弹",
+      "prefab": "bullet_skill_touzhiwu",
+      "speed": 0,
+      "atk": 80,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 15,
+      "name": "飞镖-子弹",
+      "prefab": "bullet_skill_feibiao",
+      "speed": 0,
+      "atk": 70,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 16,
+      "name": "反弹波-子弹",
+      "prefab": "bullet_skill_fantanbo",
+      "speed": 800,
+      "atk": 30,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 17,
+      "name": "动感光波-子弹",
+      "prefab": "bullet_skill_dongganguangbo",
+      "speed": 0,
+      "atk": 40,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 18,
+      "name": "跟踪弹-爆炸-子弹",
+      "prefab": "bullet_skill_genzondan_baozha",
+      "speed": 0,
+      "atk": 60,
+      "beatBackDistince": 0,
+      "audio": "hitMonster"
+    },
+    {
+      "id": 101,
+      "name": "怪物-4-子弹",
+      "prefab": "bullet_monster_4",
+      "speed": 800,
+      "atk": 25,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 102,
+      "name": "怪物-5-大子弹",
+      "prefab": "bullet_monster_5",
+      "speed": 400,
+      "atk": 25,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 103,
+      "name": "怪物-5-小子弹",
+      "prefab": "bullet_monster_4",
+      "speed": 800,
+      "atk": 25,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 104,
+      "name": "怪物-9-子弹",
+      "prefab": "bullet_monster_9",
+      "speed": 700,
+      "atk": 25,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 105,
+      "name": "怪物-10-子弹",
+      "prefab": "bullet_monster_10",
+      "speed": 0,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 106,
+      "name": "怪物-11-子弹",
+      "prefab": "bullet_monster_11",
+      "speed": 0,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 107,
+      "name": "怪物-13-子弹",
+      "prefab": "bullet_monster_13",
+      "speed": 0,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 108,
+      "name": "怪物-14-子弹",
+      "prefab": "bullet_monster_14",
+      "speed": 0,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 109,
+      "name": "怪物-15-子弹",
+      "prefab": "bullet_monster_15",
+      "speed": 1000,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 110,
+      "name": "怪物-16-子弹",
+      "prefab": "bullet_monster_16",
+      "speed": 800,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 111,
+      "name": "怪物-18-子弹",
+      "prefab": "bullet_monster_18",
+      "speed": 1200,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 112,
+      "name": "怪物-17-技能1子弹",
+      "prefab": "bullet_monster_17_skill1",
+      "speed": 1200,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 113,
+      "name": "怪物-17-技能2子弹",
+      "prefab": "bullet_monster_17_skill2",
+      "speed": 0,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 114,
+      "name": "怪物-17-技能3子弹",
+      "prefab": "bullet_monster_17_skill3",
+      "speed": 0,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 115,
+      "name": "怪物-22-子弹",
+      "prefab": "bullet_monster_22",
+      "speed": 1500,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 116,
+      "name": "怪物-23-子弹",
+      "prefab": "bullet_monster_23",
+      "speed": 0,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 117,
+      "name": "怪物-24-子弹",
+      "prefab": "bullet_monster_24_skill1",
+      "speed": 1000,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 118,
+      "name": "怪物-24-子弹",
+      "prefab": "bullet_monster_24_skill2",
+      "speed": 0,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    },
+    {
+      "id": 119,
+      "name": "怪物-3000-子弹",
+      "prefab": "bullet_monster_3000",
+      "speed": 750,
+      "atk": 35,
+      "beatBackDistince": 0,
+      "audio": ""
+    }
+  ],
+  "prop": [
+    {
+      "id": 1,
+      "type": 2,
+      "name": "经验",
+      "info": "经验",
+      "icon": "prop_exp1",
+      "prefab": "prop1",
+      "p1": 1,
+      "p2": 2,
+      "quality": 1,
+      "wearIndex": 0,
+      "blessId": 0,
+      "atk": 0,
+      "hp": 0,
+      "weaponid": 0,
+      "suit_id": 0
+    },
+    {
+      "id": 2,
+      "type": 2,
+      "name": "金币",
+      "info": "经验",
+      "icon": "prop_coin1",
+      "prefab": "prop2",
+      "p1": 1,
+      "p2": 2,
+      "quality": 1,
+      "wearIndex": 0,
+      "blessId": 0,
+      "atk": 0,
+      "hp": 0,
+      "weaponid": 0,
+      "suit_id": 0
+    }
+  ],
+  "globalConfig": {
+    "defaultAttackNum": 20,
+    "defaultHpNum": 200,
+    "defaultDefNum": 5,
+    "defaultMoveNum": 350,
+    "defaultCirtNum": 20,
+    "defaultCostPower": 5,
+    "defaultFailAwardExp": 1,
+    "defaultFailWardCoin": 2,
+    "defaultFightMaxExp": 100,
+    "defaultMapBg": "map_level_1",
+    "defaultMaxLevel": 8,
+    "defaultMaxPower": 30,
+    "defaultPassAwardExp": 10,
+    "defaultPassWardCoin": 20,
+    "defaultPowerNum": 30,
+    "shopDefaultBjBox1CoinFree": 1000,
+    "shopDefaultBjBoxCoinFree": 3000,
+    "defaultPowerRefreshTime": 600,
+    "defaultShopKillMonsterNum": 1000,
+    "fightPowerBaseNum": 40,
+    "fightUpgradeExpReltion": {
+      "1": 60,
+      "2": 60,
+      "3": 60,
+      "4": 60,
+      "5": 60,
+      "6": 60,
+      "7": 60,
+      "8": 60,
+      "9": 60,
+      "10": 60,
+      "11": 60,
+      "12": 60,
+      "13": 60,
+      "14": 80,
+      "15": 80,
+      "16": 80,
+      "17": 80,
+      "18": 80,
+      "19": 80,
+      "20": 80,
+      "21": 100,
+      "22": 100,
+      "23": 100,
+      "24": 100,
+      "25": 100,
+      "26": 100,
+      "27": 100,
+      "28": 100,
+      "29": 100,
+      "30": 150,
+      "31": 150,
+      "32": 150,
+      "33": 150,
+      "34": 150,
+      "35": 150,
+      "36": 150,
+      "37": 150,
+      "38": 150,
+      "39": 150,
+      "40": 200,
+      "41": 200,
+      "41": 200,
+      "42": 200,
+      "43": 200,
+      "44": 200,
+      "45": 250,
+      "46": 250,
+      "47": 250,
+      "48": 250,
+      "49": 250,
+      "50": 250,
+      "51": 300
+    },
+    "monsterCoinNum": 5,
+    "shopDefaultCoinActivity1": 1000,
+    "shopDefaultCoinActivity1RefreshTime": 300,
+    "shopDefaultCoinActivity2": 2000,
+    "shopDefaultCoinActivity2RefreshTime": 1200,
+    "shopDefaultCoinFree": 500,
+    "shopDefaultNewWelfareCoin": 1000,
+    "shopDefaultNewWelfareEquip": 1,
+    "shopDefaultNewWelfareExp": 150,
+    "talentConfigReltion": {
+      "1": {
+        "type": 1,
+        "val": 30,
+        "maxExp": 100
+      },
+      "2": {
+        "type": 2,
+        "val": 20,
+        "maxExp": 200
+      },
+      "3": {
+        "type": 3,
+        "val": 50,
+        "maxExp": 300
+      },
+      "4": {
+        "type": 4,
+        "val": 5,
+        "maxExp": 400
+      },
+      "5": {
+        "type": 1,
+        "val": 20,
+        "maxExp": 500
+      },
+      "6": {
+        "type": 2,
+        "val": 20,
+        "maxExp": 600
+      },
+      "7": {
+        "type": 3,
+        "val": 20,
+        "maxExp": 700
+      },
+      "8": {
+        "type": 4,
+        "val": 3,
+        "maxExp": 800
+      },
+      "9": {
+        "type": 1,
+        "val": 20,
+        "maxExp": 900
+      },
+      "10": {
+        "type": 2,
+        "val": 20,
+        "maxExp": 1000
+      },
+      "11": {
+        "type": 3,
+        "val": 20,
+        "maxExp": 1100
+      },
+      "12": {
+        "type": 4,
+        "val": 5,
+        "maxExp": 1200
+      },
+      "13": {
+        "type": 1,
+        "val": 20,
+        "maxExp": 1300
+      },
+      "14": {
+        "type": 2,
+        "val": 20,
+        "maxExp": 1400
+      },
+      "15": {
+        "type": 3,
+        "val": 20,
+        "maxExp": 1500
+      },
+      "16": {
+        "type": 4,
+        "val": 10,
+        "maxExp": 1600
+      },
+      "17": {
+        "type": 1,
+        "val": 20,
+        "maxExp": 1700
+      },
+      "18": {
+        "type": 2,
+        "val": 20,
+        "maxExp": 1800
+      },
+      "19": {
+        "type": 3,
+        "val": 20,
+        "maxExp": 1900
+      },
+      "20": {
+        "type": 2,
+        "val": 15,
+        "maxExp": 2000
+      }
+    },
+    "defaultWeaponId": 9,
+    "defaultNormalWeaponId": 9,
+    "mapFightDefaultExpNum": 20,
+    "mapFightDefaultExpVal": 10,
+    "fightMaxMonsterNum": 25,
+    "defaultAngerMaxExp": 10,
+    "skillUpgradeCostCoin1": 300,
+    "skillUpgradeCostCoin2": 800,
+    "skillUpgradeCostCoin3": 3000,
+    "skillUpgradeCostCoin4": 5000,
+    "skillUpgradeCostCoin5": 10000,
+    "shareGetCoinNum": 1000,
+    "adCoinNum": 5000,
+    "adPowerNum": 30,
+    "adTime": 3,
+    "fhTime": 1,
+    "maxQhLevel": 10,
+    "weaponUpgradeCostCoin1": {
+      "costCoin": 1000,
+      "atk": 3,
+      "defend": 1
+    },
+    "weaponUpgradeCostCoin2": {
+      "costCoin": 2000,
+      "atk": 5,
+      "defend": 2
+    },
+    "weaponUpgradeCostCoin3": {
+      "costCoin": 3000,
+      "atk": 8,
+      "defend": 3
+    },
+    "weaponUpgradeCostCoin4": {
+      "costCoin": 3500,
+      "atk": 10,
+      "defend": 4
+    },
+    "weaponUpgradeCostCoin5": {
+      "costCoin": 4000,
+      "atk": 15,
+      "defend": 5
+    },
+    "weaponUpgradeCostCoin6": {
+      "costCoin": 5000,
+      "atk": 20,
+      "defend": 6
+    },
+    "weaponUpgradeCostCoin7": {
+      "costCoin": 8000,
+      "atk": 22,
+      "defend": 7
+    },
+    "weaponUpgradeCostCoin8": {
+      "costCoin": 10000,
+      "atk": 25,
+      "defend": 8
+    },
+    "weaponUpgradeCostCoin9": {
+      "costCoin": 20000,
+      "atk": 28,
+      "defend": 9
+    },
+    "weaponUpgradeCostCoin10": {
+      "costCoin": 30000,
+      "atk": 30,
+      "defend": 10
+    },
+    "maxHitParticleCount": 4,
+    "defaultPassBox1Coin": 1000,
+    "defaultPassBox1Exp": 100,
+    "defaultPassBox2Coin": 2000,
+    "defaultPassBox2Exp": 200,
+    "defaultPassBox3Coin": 3000,
+    "defaultPassBox3Exp": 200,
+    "defaultPassBox3WeaponId": 16
+  }
+}
